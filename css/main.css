@@ -272,3 +272,9 @@ main h2{
     border-radius: 50%;
     padding: 4px
 }
+
+@media (max-width: 575px){
+    .row.g-5{
+        --bs-gutter-x: 1.5rem;
+    }
+}
