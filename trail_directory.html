@@ -63,8 +63,13 @@
                     <p>Looking for your next hiking destination? These are trails that we have previously hiked, sorted from easiest to most difficult.
                     Distances and times are approximate, so always check with the park before you head out.</p>
                     <!--attempt at finidng trails near zip code/visitor location-->
-                    <form class="callout mt-4" onsubmit="window.open('https:')>
-
+                    <form class="callout mt-4" onsubmit="window.open('https://www.google.com/maps/search/?api=1&query=hiking+trails+near+'+encodeURIComponent(this.zip.value)); return false;">
+                        <label for="zip" class="form-label"><strong>Find trails near you</strong></label>
+                        <div class="d-flex flex-wrap gap-2">
+                            <input type="text" class="form-control w-auto flex-grow-1" id="zip" name="zip" placeholder="Enter a zip code" required>
+                            <button type="submit" class="btn btn-trail">Search</button>
+                            
+                        </div>
                     </form>
                     <section class="mt-4">
                         <div class="row row-cols-1 row-cols-md-2 g-4">
